@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "91d84daa4a01a9932e3bb409f85eea75"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/ly-ly",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/ly-ly/index.html",
+        "type": "file",
+        "md5": "e55e6d554c239d28a614307e0365c7c7"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "108f8f0397563826bd81fd01b8763e3c"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "34d261be13e379ef26dd898e041fd9e9"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "6b0ad85164f6aa49c1d6d98dfbc7bae3"
+    },
+    {
+        "path": "learn-quran-a-complete-guide-to-understanding-and-connecting-with-the-holy-book",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-a-complete-guide-to-understanding-and-connecting-with-the-holy-book/index.html",
+        "type": "file",
+        "md5": "7812a46a62e0b2235be77e9410952c21"
+    },
+    {
+        "path": "learn-quran-the-journey-to-spiritual-growth-and-enlightenment",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-the-journey-to-spiritual-growth-and-enlightenment/index.html",
+        "type": "file",
+        "md5": "299eb2ad1dbbaa96ad269ca63e06b7e5"
+    },
+    {
+        "path": "learn-quran-your-gateway-to-divine-wisdom",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-your-gateway-to-divine-wisdom/index.html",
+        "type": "file",
+        "md5": "2f010e48ac8a211d566d9a890b52c015"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/download.png",
+        "type": "file",
+        "md5": "4438306c812223f9097c5316cb323c86"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/download-2xl.png",
+        "type": "file",
+        "md5": "6a30d64f3bf954c497169b05276d7b90"
+    },
+    {
+        "path": "/media/website/responsive/download-lg.png",
+        "type": "file",
+        "md5": "6a30d64f3bf954c497169b05276d7b90"
+    },
+    {
+        "path": "/media/website/responsive/download-md.png",
+        "type": "file",
+        "md5": "6a30d64f3bf954c497169b05276d7b90"
+    },
+    {
+        "path": "/media/website/responsive/download-sm.png",
+        "type": "file",
+        "md5": "6a30d64f3bf954c497169b05276d7b90"
+    },
+    {
+        "path": "/media/website/responsive/download-xl.png",
+        "type": "file",
+        "md5": "6a30d64f3bf954c497169b05276d7b90"
+    },
+    {
+        "path": "/media/website/responsive/download-xs.png",
+        "type": "file",
+        "md5": "6a30d64f3bf954c497169b05276d7b90"
+    },
+    {
+        "path": "quran-reading-classes-online-bringing-the-words-of-allah-to-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-classes-online-bringing-the-words-of-allah-to-your-home/index.html",
+        "type": "file",
+        "md5": "25dd32eae8428934d67a2b7a90b59bdc"
+    },
+    {
+        "path": "quran-reading-classes-online-your-gateway-to-mastering-the-words-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-classes-online-your-gateway-to-mastering-the-words-of-allah/index.html",
+        "type": "file",
+        "md5": "74f7afab2278cf2e40924029f62e10fb"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "41a12116b117e604d9f28d1544d77427"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "3e784a9c7af74c4e1b74866dd4fa5143"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "3cf82ee3c7f48c77c81ca48207b89f6d"
+    }
+]
